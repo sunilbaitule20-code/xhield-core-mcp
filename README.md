@@ -31,7 +31,7 @@ Standard OCR and document-parsing pipelines extract **text**, not **truth**. If 
 
 **Xhield Core** is a lightweight, two-layer forensic firewall designed to sit directly in front of underwriting workflows, HR background checks (BGV), and autonomous AI agents. In **under 3 seconds**, it inspects the hidden binary structure and visual integrity of any uploaded file before your business trusts it.
 
-```text
+``text
   Incoming File (PDF / PNG / JPG)
                  │
                  ▼
@@ -64,5 +64,7 @@ What Xhield Core CatchesTampered PDF Bank Statements (altered balances, injected
 }
 REST API QuickstartIntegrate directly into any lending, KYC, or HR backend with a single HTTP call:Bashcurl -X POST "[https://xhield-core.onrender.com/v1/verify](https://xhield-core.onrender.com/v1/verify)" \
   -H "X-API-Key: YOUR_API_KEY" \
+
   -F "file=@bank_statement.pdf"
 PricingSimple, transparent, pay-as-you-scale access. Unlock keys directly inside the Web Sandbox via UPI / UPI International (0% fee) or contact us for global invoicing.PlanPrice (India / UPI)Price (Global)QuotaAccessGuest₹0$03 scans / 24hWeb SandboxStarter₹499$950 scans (30 days)Web + REST API + MCPPro₹1,999$29300 scans (30 days)Web + REST API + MCPEnterprise₹14,999 / moCustom2,500+ scans / moDedicated server + custom Layer 1 tuningContact & Enterprise PilotsNeed a dedicated production instance, custom bank-template tuning, or bulk verification?Live App: https://xhield-core.onrender.com/Email: [your-email@example.com]
+PricingSimple, transparent, pay-as-you-scale access. Unlock keys directly inside the Web Sandbox via UPI / UPI International (0% fee) or contact us for global invoicing.PlanPrice (India / UPI)Price (Global)QuotaAccessGuest₹0$03 scans / 24hWeb SandboxStarter₹499$950 scans (30 days)Web + REST API + MCPPro₹1,999$29300 scans (30 days)Web + REST API + MCPEnterprise₹14,999 / moCustom2,500+ scans / moDedicated server + custom Layer 1 tuningContact & Enterprise PilotsNeed a dedicated production instance, custom bank-template tuning, or bulk verification?Live App: https://xhield-core.onrender.com/Email: [your-email@example.com]Built by Xhield AI — Defending financial truth in the age of synthetic media.
