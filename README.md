@@ -1,6 +1,37 @@
 <div align="center">
 
 # XHIELD CORE
+### Building the Truth Layer Against AI Crime & Synthetic Media
+
+**When anyone can fabricate reality in 60 seconds, trust requires forensic proof.**
+
+[![Try Live Sandbox](https://img.shields.io/badge/LIVE_SANDBOX-3_FREE_SCANS-00E676?style=for-the-badge)](https://xhield-core.onrender.com/)
+[![MCP Server](https://img.shields.io/badge/MCP_SERVER-READY-7C3AED?style=for-the-badge)](#-connect-to-ai-agents-mcp)
+[![Zero Retention](https://img.shields.io/badge/PRIVACY-100%25_IN--RAM-111827?style=for-the-badge)](#zero-retention-architecture)
+
+</div>
+
+---
+
+## The Mission: Defending Digital Reality
+
+We are entering an era where **human eyes and ears are no longer reliable security filters**. Generative AI has weaponized deception at scale—turning deepfakes, cloned voices, synthetic images, and forged financial documents into zero-skill, everyday crimes.
+
+This is not just a fintech problem. It is a **public safety crisis**. When fake evidence can drain a bank account, frame an innocent person, or fool an autonomous AI agent, the internet needs an independent, zero-retention verification layer.
+
+**Xhield AI** is building that defense—starting where AI crime hits hardest today.
+
+| Phase | Scope | Status |
+| :--- | :--- | :--- |
+| **Phase 1 — Xhield Core** | Deterministic X-Ray + Explainable AI for forged PDFs, doctored financial proofs & AI-generated images (Web, REST API & MCP) | **Live Now** |
+| **Phase 2 — Media & Call Shield** | Real-time AI voice-scam defense & deepfake media verification | **In Development** |
+
+> [!CAUTION]
+> **Why Traditional Tools Fail:** Legacy OCR and standard AI wrappers only read *surface text*—they don't inspect binary structure, pixel compression, or cryptographic provenance. Xhield Core looks beneath the surface in **under 3 seconds**, strictly in RAM, with zero data stored.
+
+---<div align="center">
+
+# XHIELD CORE
 ### Zero-Retention Forensic Firewall for Financial Documents & AI Agents
 
 **OCR reads what a document says. Xhield Core verifies whether it is real.**
