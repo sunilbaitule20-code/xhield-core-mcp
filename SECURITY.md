@@ -15,7 +15,7 @@ Xhield Core is designed for regulated financial, KYC, and HR documents:
 If you discover a security vulnerability, API bypass, or a forged document that evades detection, please **do not** open a public GitHub Issue.
 
 Report it privately via email:
-- **Email:** nirav.baitule70@gamil.com
+- **Email:** niravbaitule70@gamil.com
 - **Subject:** `[SECURITY] Xhield Core Report`
 
 Please include steps to reproduce (or an anonymized sample file). We acknowledge all security reports within **24–48 hours**.
